@@ -45,18 +45,6 @@
         username: "blue_toucan",
       }
     },
-    Likes: {
-      11: {
-        id: 11,
-        likerId: 11,
-	videoId: 25     
-      },
-      25: {
-        id: 25,
-        likerId: 6,
-	videoId: 2     
-      },
-    },
   },
   ui: {
     loading: true/false,
