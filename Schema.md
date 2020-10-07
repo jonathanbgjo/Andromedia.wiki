@@ -23,7 +23,6 @@
 | `id`          | integer   | not null, primary key          |   |   |
 | `title`       | string    | not null                       |   |   |
 | `description` | string    | not null                       |   |   |
-| `length`      | integer   | not null                       |   |   |
 | `uploader_id` | integer   | not null, indexed, foreign key |   |   |
 | `created_at`  | datetime  | not null                       |   |   |
 | `updated_at`  | datetime  | not null                       |   |   |
