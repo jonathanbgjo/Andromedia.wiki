@@ -5,13 +5,13 @@
       11: {
         id: 11,
         title: "blue_macaw",
-        uploader_id: 11,
+        uploaderId: 11,
         videoUrl: “????”      
       },
       25: {
         id: 25,
         username: "blue_toucan",
-	uploader_id: 11,
+	uploaderId: 11,
         videoUrl: “???”
       }
     },
@@ -20,19 +20,19 @@
         id: 1,
         body: “FSP like blueberries",
         authorId: 11,
-	video_id: 25
+	videoId: 25
       },
       2: {
         id: 2,
         body: “FSP also like blue potatoes",
         authorId: 25,
-	video_id, 25
+	videoId, 25
       },
       3: {
         id: 3,
         body: “FSP are more like fruit",
         authorId: 11,
-        video_id: 11
+        videoId: 11
       }
     },
     users: {
@@ -48,13 +48,13 @@
     Likes: {
       11: {
         id: 11,
-        liker_id: 11,
-	video_id: 25     
+        likerId: 11,
+	videoId: 25     
       },
       25: {
         id: 25,
-        liker_id: 6,
-	video_id: 2     
+        likerId: 6,
+	videoId: 2     
       },
     },
   },
