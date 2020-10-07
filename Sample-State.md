@@ -11,7 +11,7 @@
       25: {
         id: 25,
         username: "blue_toucan",
-	   uploader_id: 11,
+	uploader_id: 11,
         videoUrl: “???”
       }
     },
@@ -20,13 +20,13 @@
         id: 1,
         body: “FSP like blueberries",
         authorId: 11,
-	   video_id: 25
+	video_id: 25
       },
       2: {
         id: 2,
         body: “FSP also like blue potatoes",
         authorId: 25,
-	   video_id, 25
+	video_id, 25
       },
       3: {
         id: 3,
@@ -49,12 +49,12 @@
       11: {
         id: 11,
         liker_id: 11,
-	   video_id: 25     
+	video_id: 25     
       },
       25: {
         id: 25,
         liker_id: 6,
-	   video_id: 2     
+	video_id: 2     
       },
     },
   },
