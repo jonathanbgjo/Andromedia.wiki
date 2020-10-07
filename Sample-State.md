@@ -26,7 +26,7 @@
         id: 2,
         body: “FSP also like blue potatoes",
         authorId: 25,
-        videoId, 25
+        videoId: 25
       },
       3: {
         id: 3,
