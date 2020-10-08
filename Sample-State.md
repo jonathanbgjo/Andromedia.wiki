@@ -1,7 +1,7 @@
 ```js
 {
   entities: {
-    Videos: {
+    videos: {
       11: {
         id: 11,
         title: "blue_macaw",
@@ -13,7 +13,7 @@
 	uploaderId: 11,
       }
     },
-    Comments: {
+    comments: {
       1: {
         id: 1,
         body: “FSP like blueberries",
@@ -33,7 +33,7 @@
         videoId: 11
       }
     },
-    Users: {
+    users: {
       11: {
         id: 11,
         username: "blue_macaw",      
