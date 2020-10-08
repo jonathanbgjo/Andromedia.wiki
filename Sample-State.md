@@ -5,14 +5,12 @@
       11: {
         id: 11,
         title: "blue_macaw",
-        uploaderId: 11,
-        videoUrl: “????”      
+        uploaderId: 11,     
       },
       25: {
         id: 25,
         username: "blue_toucan",
 	uploaderId: 11,
-        videoUrl: “???”
       }
     },
     Comments: {
