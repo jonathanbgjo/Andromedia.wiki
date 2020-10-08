@@ -27,7 +27,6 @@
 
 ### `comments`
 + `POST /api/videos/:video_id/comments` - comment on a video
-+ `GET /api/videos/:video_id/comments` - get all comments on a video     #Can you double check this one Zach!
 + `DELETE /api/videos/:video_id/comments` - delete comment on a video
 
 Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
