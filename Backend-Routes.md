@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
++ `GET /api/users` - returns the user information of displayed videos and for the User Search feature
 + `POST /api/users` - sign up
 
 ### `session`
@@ -29,4 +29,4 @@
 + `POST /api/videos/:video_id/comments` - comment on a video
 + `DELETE /api/videos/:video_id/comments` - delete comment on a video
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
+See [Sample State](sample-state).
