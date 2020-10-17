@@ -22,6 +22,7 @@
 |  -------------|-----------|--------------------------------|---|---|
 | `id`          | integer   | not null, primary key          |   |   |
 | `title`       | string    | not null                       |   |   |
+| `views`       | integer   | not null                       |   |   |
 | `description` | string    | not null                       |   |   |
 | `uploader_id` | integer   | not null, indexed, foreign key |   |   |
 | `created_at`  | datetime  | not null                       |   |   |
